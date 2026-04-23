@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Moca House Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page-layout">
+
+    <header class="header">
+        🌿 Moca House: Café & Esencia 
+    </header>
+
+    <nav class="nav">
+        <button class="btn-main">Inicio</button>
+        <button class="btn-sec">Menú</button>
+        <button class="btn-sec">Órdenes Activas</button>
+        <button class="btn-sec">Inventario</button>
+
+        <div class="user-box">
+            <div class="name">Mesero</div>
+            <div class="role">Turno Mañana</div>
+        </div>
+    </nav>
+
+    <main class="main">
+        <h2>📊 Estado</h2>
+
+        <div class="dashboard">
+            <div class="card card-moca">☕ Mocachino Arábica<br><span>45 tazas</span></div>
+            <div class="card card-helado">🍦 Moca Mint Helado<br><span>32 tazas</span></div>
+            <div class="card card-bakery">🥐 Pastelería Artesanal<br><span>20 u.</span></div>
+            <div class="card card-ventas">💰 Caja Diaria<br><span>$4,150</span></div>
+
+            <div class="tabla">
+                <h3>Ventas</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Horario</th>
+                            <th>Ventas</th>
+                            <th>Tickets</th>
+                            <th>Ticket Prom.</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>08:00 - 10:00</td><td>$1,200</td><td>25</td><td>$48</td></tr>
+                        <tr><td>10:00 - 12:00</td><td>$950</td><td>18</td><td>$52</td></tr>
+                        <tr><td>12:00 - 14:00</td><td>$1,500</td><td>30</td><td>$50</td></tr>
+                        <tr><td>14:00 - 16:00</td><td>$500</td><td>12</td><td>$41</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="tabla">
+                <h3>Insumos</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Ingrediente</th>
+                            <th>Estado</th>
+                            <th>Cantidad</th>
+                            <th>Alerta</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>☕ Grano Espresso</td><td>Óptimo</td><td>15kg</td><td>--</td></tr>
+                        <tr><td>🍫 Jarabe Choco</td><td>Bajo</td><td>2L</td><td><span class="status-bajo">Reordenar</span></td></tr>
+                        <tr><td>🥛 Leche Entera</td><td>Medio</td><td>12L</td><td>Vence pronto</td></tr>
+                        <tr><td>🍃 Menta Fresca</td><td>Crítico</td><td>1L</td><td><span class="status-critico">Urgente</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <aside class="sidebar">
+        <h3>Actividad Reciente</h3>
+        <div class="actividad-item">
+            <span class="icon">☕</span>
+            <span class="info">2 Mocachinos Blancos</span>
+            <span class="time">2 min</span>
+        </div>
+        <div class="actividad-item">
+            <span class="icon">🥐</span>
+            <span class="info">1 Roll de Canela</span>
+            <span class="time">8 min</span>
+        </div>
+        <div class="actividad-item">
+            <span class="icon">☕</span>
+            <span class="info">1 Moca Mint Helado</span>
+            <span class="time">12 min</span>
+        </div>
+        <div class="actividad-item">
+            <span class="icon">🥯</span>
+            <span class="info">2 Bagels Mix</span>
+            <span class="time">20 min</span>
+        </div>
+    </aside>
+
+    <footer class="footer">
+        © 2026 Moca House.
+    </footer>
+
+</div>
+
+</body>
+</html>
